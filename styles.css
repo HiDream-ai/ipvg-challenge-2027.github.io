@@ -370,7 +370,8 @@ code {
     margin: 16px 0 6px;
 }
 
-.dataset-tree {
+.dataset-tree,
+.submission-step pre {
     background-color: #edf1f7;
     border-radius: 3px;
     font-size: .85rem;
@@ -426,7 +427,6 @@ code {
 .submission-flow {
     display: flex;
     gap: 30px;
-    margin: 25px 0 0;
 }
 
 .submission-step {
@@ -434,6 +434,7 @@ code {
     border-radius: var(--radius);
     border-top: 4px solid var(--primary-color);
     flex: 1;
+    min-width: 0;
     padding: 25px;
     transition: var(--transition);
 }
@@ -469,6 +470,21 @@ code {
     font-family: "Lora", serif;
     font-size: 1.2rem;
     margin: 0;
+}
+
+.submission-step pre,
+.submission-steps-list {
+    margin-top: 12px;
+}
+
+.submission-steps-list {
+    display: grid;
+    gap: 10px;
+    overflow-wrap: anywhere;
+}
+
+.step-label {
+    font-weight: 700;
 }
 
 .evaluation-metrics {

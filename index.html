@@ -187,26 +187,56 @@
                     <div class="section-underline"></div>
                 </div>
                 <div class="content-box">
-                    <p>For each track, each team may submit the results of at most three runs. The team must select one run as its primary run for performance comparison across teams.</p>
                     <div class="submission-flow">
                         <div class="submission-step">
                             <div class="step-header">
                                 <div class="step-number">01</div>
-                                <h4>Submit Up to Three Runs</h4>
+                                <h4>Prepare Results</h4>
                             </div>
                             <div class="step-content">
-                                <p>A team may submit no more than three runs for each challenge track.</p>
+                                <p>Generate one video for each sample in <code>eval.json</code>, totaling 200 videos per submitted track.</p>
+                                <div class="code-block">
+                                    <pre>submission/
+├── 1.mp4
+├── 2.mp4
+├── ...
+└── 200.mp4</pre>
+                                </div>
                             </div>
                         </div>
                         <div class="submission-step">
                             <div class="step-header">
                                 <div class="step-number">02</div>
-                                <h4>Select the Primary Run</h4>
+                                <h4>Package & Submit</h4>
                             </div>
                             <div class="step-content">
-                                <p>One run must be designated as the primary submission. Evaluation of the second and third runs is not guaranteed.</p>
+                                <p>Compress your results and submit via Google Drive with proper sharing permissions.</p>
+                                <div class="submission-steps-list">
+                                    <div class="step-item">
+                                        <span class="step-label">Step 1:</span>
+                                        <span>Compress results into <code>facial_results.zip</code> (Track 1) or <code>sequential_action_results.zip</code> (Track 2)</span>
+                                    </div>
+                                    <div class="step-item">
+                                        <span class="step-label">Step 2:</span>
+                                        <span>Upload to Google Drive with sharing: <em>"Anyone with the link can view"</em></span>
+                                    </div>
+                                    <div class="step-item">
+                                        <span class="step-label">Step 3:</span>
+                                        <span>Send shareable URL(s) to <a href="mailto:panyw.ustc@gmail.com">panyw.ustc@gmail.com</a></span>
+                                    </div>
+                                </div>
                             </div>
                         </div>
+                    </div>
+
+                    <div class="note-box">
+                        <i class="fas fa-exclamation-circle" aria-hidden="true"></i>
+                        <p>Videos must be encoded in H.264 and saved in MP4 format. Non-compliant submissions may be disqualified.</p>
+                    </div>
+
+                    <div class="note-box">
+                        <i class="fas fa-info-circle" aria-hidden="true"></i>
+                        <p><strong>Important:</strong> Only the most recent submission per track will be evaluated. Results will be downloaded after the submission deadline. Strictly follow the specified folder structure and naming conventions.</p>
                     </div>
                 </div>
             </section>
