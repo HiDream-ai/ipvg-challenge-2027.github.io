@@ -359,6 +359,11 @@ code {
     margin-right: 10px;
 }
 
+.dataset-fields {
+    margin: 8px 0 12px;
+    padding-left: 22px;
+}
+
 .dataset-link {
     align-items: center;
     background-color: var(--primary-color);

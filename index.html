@@ -119,7 +119,15 @@
                         </div>
                         <div class="dataset-item">
                             <h4><i class="fas fa-vial" aria-hidden="true"></i> Testing Dataset</h4>
-                            <p>The testing set contains 200 person identities that are unseen in the training data. Each identity is represented by one or more portrait images and five textual prompts, resulting in 1,000 identity-image and prompt pairs for testing.</p>
+                            <p><code>eval.json</code> contains 200 evaluation samples. Each sample has two fields.</p>
+                            <ul class="dataset-fields">
+                                <li><code>img</code> — reference face image</li>
+                                <li><code>prompt</code> — text prompt for video generation</li>
+                            </ul>
+                            <p>The <code>test_track1/final/</code> directory contains <code>eval.json</code> and an <code>images/</code> folder with files <code>id001.webp</code> through <code>id200.webp</code>.</p>
+                            <a class="dataset-link" href="https://github.com/HiDream-ai/ipvg-challenge-2026.github.io/releases/download/testset/IPVG2026-Test-Track1.zip" target="_blank" rel="noopener noreferrer">
+                                <i class="fas fa-download" aria-hidden="true"></i> Download Track 1 Test Set
+                            </a>
                         </div>
                     </div>
 
@@ -134,7 +142,17 @@
                         </div>
                         <div class="dataset-item">
                             <h4><i class="fas fa-vial" aria-hidden="true"></i> Testing Dataset</h4>
-                            <p>The testing set contains unseen identities paired with complex multi-action timeline prompts, such as <code>0-2s: [Action A]; 2-5s: [Action B]</code>, to evaluate sequential dynamics and identity preservation simultaneously.</p>
+                            <p><code>eval.json</code> contains 200 evaluation samples. Each sample has four fields.</p>
+                            <ul class="dataset-fields">
+                                <li><code>img_paths</code> — relative paths to the reference images</li>
+                                <li><code>class_label</code> — list of class labels</li>
+                                <li><code>global_prompt</code> — prompt for the full video</li>
+                                <li><code>temporal_captions</code> — events with <code>start</code>, <code>end</code>, and <code>description</code> fields</li>
+                            </ul>
+                            <p>The <code>test_track2/final/</code> directory contains <code>eval.json</code> and an <code>images/</code> folder organized by class. The <code>man/</code> and <code>woman/</code> folders each contain <code>celebrity/</code> and <code>commoner/</code> subfolders.</p>
+                            <a class="dataset-link" href="https://github.com/HiDream-ai/ipvg-challenge-2026.github.io/releases/download/testset/IPVG2026-Test-Track2.zip" target="_blank" rel="noopener noreferrer">
+                                <i class="fas fa-download" aria-hidden="true"></i> Download Track 2 Test Set
+                            </a>
                         </div>
                     </div>
                 </div>
