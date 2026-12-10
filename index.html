@@ -119,15 +119,24 @@
                         </div>
                         <div class="dataset-item">
                             <h4><i class="fas fa-vial" aria-hidden="true"></i> Testing Dataset</h4>
-                            <p><code>eval.json</code> contains 200 evaluation samples. Each sample has two fields.</p>
-                            <ul class="dataset-fields">
-                                <li><code>img</code> — reference face image</li>
-                                <li><code>prompt</code> — text prompt for video generation</li>
-                            </ul>
-                            <p>The <code>test_track1/final/</code> directory contains <code>eval.json</code> and an <code>images/</code> folder with files <code>id001.webp</code> through <code>id200.webp</code>.</p>
+                            <p>Download the facial track test dataset containing 200 evaluation samples with reference face images and prompts.</p>
                             <a class="dataset-link" href="https://github.com/HiDream-ai/ipvg-challenge-2026.github.io/releases/download/testset/IPVG2026-Test-Track1.zip" target="_blank" rel="noopener noreferrer">
                                 <i class="fas fa-download" aria-hidden="true"></i> Download Track 1 Test Set
                             </a>
+                            <h5 class="dataset-test-heading">Track 1 Test Dataset Content</h5>
+                            <p>The Track 1 test set contains <strong>200 evaluation samples</strong> in <code>eval.json</code>. Each sample corresponds to one facial identity-preserving generation case and includes:</p>
+                            <ul class="dataset-fields">
+                                <li><code>img</code>: reference face image</li>
+                                <li><code>prompt</code>: prompt for video generation</li>
+                            </ul>
+                            <h5 class="dataset-test-heading">Track 1 Directory Structure</h5>
+                            <pre class="dataset-tree">test_track1/final/
+├── eval.json
+└── images/
+    ├── id001.webp
+    ├── id002.webp
+    ├── ...
+    └── id200.webp</pre>
                         </div>
                     </div>
 
@@ -142,17 +151,31 @@
                         </div>
                         <div class="dataset-item">
                             <h4><i class="fas fa-vial" aria-hidden="true"></i> Testing Dataset</h4>
-                            <p><code>eval.json</code> contains 200 evaluation samples. Each sample has four fields.</p>
-                            <ul class="dataset-fields">
-                                <li><code>img_paths</code> — relative paths to the reference images</li>
-                                <li><code>class_label</code> — list of class labels</li>
-                                <li><code>global_prompt</code> — prompt for the full video</li>
-                                <li><code>temporal_captions</code> — events with <code>start</code>, <code>end</code>, and <code>description</code> fields</li>
-                            </ul>
-                            <p>The <code>test_track2/final/</code> directory contains <code>eval.json</code> and an <code>images/</code> folder organized by class. The <code>man/</code> and <code>woman/</code> folders each contain <code>celebrity/</code> and <code>commoner/</code> subfolders.</p>
+                            <p>Download the sequential action track test dataset containing 200 evaluation samples with reference images, class labels, global prompts, and temporal captions.</p>
                             <a class="dataset-link" href="https://github.com/HiDream-ai/ipvg-challenge-2026.github.io/releases/download/testset/IPVG2026-Test-Track2.zip" target="_blank" rel="noopener noreferrer">
                                 <i class="fas fa-download" aria-hidden="true"></i> Download Track 2 Test Set
                             </a>
+                            <h5 class="dataset-test-heading">Track 2 Test Dataset Content</h5>
+                            <p>The Track 2 test set contains <strong>200 evaluation samples</strong> in <code>eval.json</code>. Each sample corresponds to one sequential action generation case and includes:</p>
+                            <ul class="dataset-fields">
+                                <li><code>img_paths</code>: relative path list of reference image(s)</li>
+                                <li><code>class_label</code>: class label list</li>
+                                <li><code>global_prompt</code>: global text prompt</li>
+                                <li><code>temporal_captions</code>: event list with <code>start</code>, <code>end</code>, and <code>description</code></li>
+                            </ul>
+                            <h5 class="dataset-test-heading">Track 2 Directory Structure</h5>
+                            <pre class="dataset-tree">test_track2/final/
+├── eval.json
+└── images/
+    ├── ball/
+    ├── bird/
+    ├── ...
+    ├── man/
+    │   ├── celebrity/
+    │   └── commoner/
+    └── woman/
+        ├── celebrity/
+        └── commoner/</pre>
                         </div>
                     </div>
                 </div>

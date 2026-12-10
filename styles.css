@@ -364,6 +364,20 @@ code {
     padding-left: 22px;
 }
 
+.dataset-test-heading {
+    color: var(--primary-color);
+    font-size: 1rem;
+    margin: 16px 0 6px;
+}
+
+.dataset-tree {
+    background-color: #edf1f7;
+    border-radius: 3px;
+    font-size: .85rem;
+    overflow-x: auto;
+    padding: 12px;
+}
+
 .dataset-link {
     align-items: center;
     background-color: var(--primary-color);
