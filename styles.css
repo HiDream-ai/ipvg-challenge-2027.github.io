@@ -246,6 +246,52 @@ main {
     margin-top: 16px;
 }
 
+#leaderboard h3 {
+    color: var(--primary-color);
+}
+
+.leaderboard-table + h3 {
+    margin-top: 2em;
+}
+
+.leaderboard-table {
+    border-collapse: collapse;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .05);
+    margin-top: 20px;
+    width: 100%;
+}
+
+.leaderboard-table th,
+.leaderboard-table td {
+    border-bottom: 1px solid var(--border-color);
+    padding: 12px 15px;
+    text-align: center;
+}
+
+.leaderboard-table th {
+    background-color: var(--primary-color);
+    color: var(--background-white);
+    font-weight: 500;
+}
+
+.leaderboard-table th span {
+    display: inline-block;
+    font-size: .85em;
+    font-weight: 400;
+}
+
+.leaderboard-table td:nth-child(2) {
+    white-space: nowrap;
+}
+
+.leaderboard-table tbody tr:nth-child(even) {
+    background-color: var(--background-light);
+}
+
+.leaderboard-table tbody tr:hover {
+    background-color: #f0f4fa;
+}
+
 .challenge-tracks {
     display: flex;
     flex-wrap: wrap;
@@ -689,6 +735,12 @@ footer {
 
     .content-box {
         padding: 22px;
+    }
+
+    .leaderboard-table th,
+    .leaderboard-table td {
+        font-size: .875rem;
+        padding: 10px 4px;
     }
 
     .footer-section {
